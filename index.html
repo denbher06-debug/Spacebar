@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spacebar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="image1.jpg" type="image/jpg">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+      
+ 
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo-wrap">
+       
+        <img src="image1.jpg" alt="Computer Shop Logo" class="logo-jpg">
+      </div>
+      <div class="shop-name">SPACEBAR</div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-list">
+        <li><a href="#home" data-target="home">Home</a></li>
+        <li><a href="#about" data-target="about">About</a></li>
+        <li><a href="#whyus" data-target="whyus">Why Us</a></li>
+        <li><a href="#services" data-target="services">Services</a></li>
+        <li><a href="#reviews" data-target="reviews">Reviews</a></li>
+        <li><a href="#contact" data-target="contact">Contact</a></li>
+      </ul>
+
+      
+      <div class="nav-indicator" id="navIndicator" aria-hidden="true"></div>
+    </nav>
+  </header>
+
+ 
+  <main>
+
+    
+    <section id="home" class="panel home-panel">
+      <div class="panel-inner">
+        <div class="home-text">
+          <h1>Your Trusted Computer Shop.</h1>
+          <p class="tagline">Fast Internet, Cheap Rent, and High Specs-Quality Computer.</p>
+          <a class="cta" href="#services">See Services</a>
+        </div>
+        <div class="home-image">
+          <img src="imahetoo.jpg" alt="Computer setup">
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="about" class="panel about-panel">
+      <div class="panel-inner reverse">
+        <div class="about-image">
+          <img src="5.jpg" alt="Technician">
+        </div>
+        <div class="about-text">
+          <h2>About Us</h2>
+          <p>I am Richard Castro, the owner of ComputerShop. We specialize in providing high-quality and clean computers. What makes our business unique is our focus on personalized solutions—whether you’re a gamer, a student, or a business professional.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="whyus" class="panel why-panel">
+      <div class="panel-inner">
+        <div class="why-text">
+          <h2>Why Choose Us?</h2>
+          <div class="why-cards">
+            <div class="why-card">
+              
+              <p>Lots of Choices. We have many different computers, from simple ones to super-fast ones.</p>
+            </div>
+            <div class="why-card">
+              
+              <p> Cheap Rent. It's way cheaper to rent from us than to buy a whole new computer.</p>
+            </div>
+            <div class="why-card">
+              
+              <p>Rent for as Long as You Need: Rent for a day, a week, or even longer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-image">
+          <img src="imahe.jpg" alt="Why us">
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="services" class="panel services-panel">
+      <div class="panel-inner single-col">
+        <h2>Our Services</h2>
+        <p class="services-intro">Clean •Fast Internet • High Specs </p>
+
+        <div class="service-cards">
+          <article class="service-card">
+            <img src="bago.jpg" alt="Clean service">
+            <h3>Clean</h3>
+
+          </article>
+
+          <article class="service-card">
+            <img src="tama.jpg" alt="Fast internet">
+            <h3>Fast Internet</h3>
+            
+          </article>
+
+          <article class="service-card">
+            <img src="akintoo.jpg" alt="High specs">
+            <h3>High Specs</h3>
+            
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="reviews" class="panel reviews-panel">
+      <div class="panel-inner single-col">
+        
+        <h2>Customer Reviews</h2>
+        <div class="reviews-list">
+          <blockquote class="review">" High specs computers!" <span></span></blockquote>
+          <blockquote class="review">"Fast internet and comfortable space." <span></span></blockquote>
+          <blockquote class="review">"Super clean shop and friendly staff." <span></span></blockquote>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="panel contact-panel">
+      <div class="panel-inner">
+        <div class="contact-left">
+          <h2>Contact Us</h2>
+          <p class="contact-item">📍 47 Sto. Niño Interior, Payatas A, Quezon City</p>
+          <p class="contact-item">📞 09458425794</p>
+          <p class="contact-item">📧 richardmichaelcastro540@gmail.com</p>
+          <p class="contact-item">💬 Facebook: <a href="https://www.facebook.com/Mek01142022" target="_blank" rel="noopener">Richard Castro</a></p>
+          <a class="fb-btn" href="https://www.facebook.com/Mek01142022" target="_blank" rel="noopener" aria-label="Open Facebook page">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook icon">
+          </a>
+        </div>
+
+        
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Richard's Computer Shop — All rights reserved</p>
+  </footer>
+
+  
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const nav = document.querySelector('.nav-list');
+    const links = Array.from(nav.querySelectorAll('a'));
+    const indicator = document.getElementById('navIndicator');
+    const toggle = document.getElementById('navToggle');
+    const navList = document.querySelector('.nav-list');
+
+    
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      navList.classList.toggle('open');
+    });
+
+   
+    function moveIndicator(targetEl) {
+      const rect = targetEl.getBoundingClientRect();
+      const navRect = document.querySelector('.main-nav').getBoundingClientRect();
+      const left = rect.left - navRect.left;
+      indicator.style.width = rect.width + 'px';
+      indicator.style.transform = 'translateX(' + left + 'px)';
+    }
+
+    
+    links.forEach(a => {
+      a.addEventListener('click', (e) => {
+
+        navList.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+
+        
+        moveIndicator(e.currentTarget);
+      });
+    });
+
+    
+    window.addEventListener('load', () => {
+      const first = links[0];
+      if (first) moveIndicator(first);
+    });
+
+    
+    const sections = Array.from(document.querySelectorAll('section'));
+    function onScroll() {
+      const offset = window.innerHeight * 0.35;
+      let activeId = sections[0].id;
+      for (const s of sections) {
+        const top = s.getBoundingClientRect().top;
+        if (top <= offset) activeId = s.id;
+      }
+      const activeLink = links.find(l => l.getAttribute('href') === '#' + activeId);
+      if (activeLink) moveIndicator(activeLink);
+    }
+    window.addEventListener('scroll', onScroll);
+    window.addEventListener('resize', () => {
+      
+      const visible = links.find(l => l.getBoundingClientRect().width > 0);
+      if (visible) moveIndicator(visible);
+    });
+
+  </script>
+
+</body>
+</html>
